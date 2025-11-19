@@ -2,6 +2,7 @@
   "expo": {
     "name": "friday-personal-assistant",
     "slug": "friday-personal-assistant",
+    "scheme": "friday-personal-assistant",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,6 +25,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6e2d699a-624f-4baa-8b91-b19f2270232b"
+      }
+    },
+    "owner": "yelscode",
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
