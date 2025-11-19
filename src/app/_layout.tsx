@@ -1,8 +1,8 @@
 import "../../global.css";
+import 'react-native-reanimated';
 
 // import { BottomSheetModalProvider } from '@gorhom/bottom-sheet';
 import { Stack } from "expo-router";
-import * as SplashScreen from "expo-splash-screen";
 import React from "react";
 import { StyleSheet } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
@@ -11,20 +11,22 @@ import { KeyboardProvider } from "react-native-keyboard-controller";
 export { ErrorBoundary } from "expo-router";
 
 // Prevent the splash screen from auto-hiding before asset loading is complete.
-SplashScreen.preventAutoHideAsync();
+// SplashScreen.preventAutoHideAsync();
 // Set the animation options. This is optional.
-SplashScreen.setOptions({
-  duration: 500,
-  fade: true,
-});
+// SplashScreen.setOptions({
+//   duration: 500,
+//   fade: true,
+// });
 
 export default function RootLayout () {
   return (
     <Providers>
       <Stack>
-        <Stack.Screen name="(app)" options={{ headerShown: false }} />
-        <Stack.Screen name="onboarding" options={{ headerShown: false }} />
-        <Stack.Screen name="login" options={{ headerShown: false }} />
+        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="index" options={{ headerShown: true }} />
+        <Stack.Screen name="hello" options={{ headerShown: true }} />
+        {/* <Stack.Screen name="onboarding" options={{ headerShown: false }} />
+        <Stack.Screen name="login" options={{ headerShown: false }} /> */}
       </Stack>
     </Providers>
   );
